@@ -1,0 +1,39 @@
+{
+  "name": "preview-css-property-inline",
+  "displayName": "Preview CSS Property Inline",
+  "description": "Preview any hex color and CSS custom properties in your code (TypeScript, JavaScript, CSS, SCSS)",
+  "version": "1.0.0",
+  "publisher": "andres-forero",
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": [
+    "Themes",
+    "Programming Languages",
+    "Other"
+  ],
+  "activationEvents": [
+    "onLanguage:typescript",
+    "onLanguage:javascript",
+    "onLanguage:typescriptreact",
+    "onLanguage:javascriptreact",
+    "onLanguage:css",
+    "onLanguage:scss"
+  ],
+  "main": "./extension.js",
+  "contributes": {},
+  "keywords": [
+    "color",
+    "preview",
+    "hex",
+    "css",
+    "custom properties",
+    "typescript",
+    "javascript",
+    "scss"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/andres-forero/preview-css-property-inline"
+  }
+}
